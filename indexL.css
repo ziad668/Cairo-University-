@@ -1,0 +1,53 @@
+body{
+  background-image: url("images.jpeg");
+  background-size: 100% 100%;
+  background-attachment: fixed;
+}
+.form{
+  background-color: #eee;
+  background-size: 100% 100%;
+  padding: 10px;
+  text-align: center;
+  text-transform: uppercase;
+  border: 12px solid #D2D1A4;
+  border-radius: 60px;
+  margin-top: 67%;
+}
+.user{
+  background-color: #C4C4C4;
+  background-size: 100% 100%;
+  color: #34789E;
+  width: 250px;
+  height: 50px;
+  border: 7px solid transparent;
+  border-radius: 45px;
+  
+  outline: none;
+  text-align: center;
+  font-size: 20px;
+  margin-left: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.user:focus{
+  border-radius: 45px;
+  border: 7px solid royalblue;
+}
+.butsb{
+  background-color: dodgerblue;
+  padding: 13px;
+  border: 8px solid dodgerblue;
+  border-radius: 30px;
+  color: white;
+  margin-bottom: 5px;
+  font-size: 25px;
+}
+h3{
+  color: dodgerblue;
+}
+.forget{
+  text-decoration: none;
+  color: #229BC9;
+  border-top: 5px solid #57B4D7;
+  border-radius: 24px;
+}
